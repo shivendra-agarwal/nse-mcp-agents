@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Which NSE MCP server each agent uses</title>
+  <desc id="d">All six agents use both NSE servers. Bars show how many tools each agent may call on nse-bhavcopy (end of day) and nse-live (delayed snapshots); notes say when the live server is used.</desc>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#8b949e">Every agent uses both NSE MCP servers</text>
+    <g font-size="15" font-weight="700">
+      <rect x="388" y="62" width="18" height="18" rx="4" fill="#0f766e"/>
+      <text x="414" y="77" fill="#8b949e">nse-bhavcopy · end of day</text>
+      <rect x="640" y="62" width="18" height="18" rx="4" fill="#4338ca"/>
+      <text x="666" y="77" fill="#8b949e">nse-live · delayed snapshots</text>
+    </g>
+    <text x="300" y="118" text-anchor="end" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">AGENT</text>
+    <text x="320" y="118" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">TOOLS IT MAY CALL (one block = one tool)</text>
+    <text x="1180" y="118" text-anchor="end" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">LIVE SERVER USED FOR</text>
+
+    <!-- each row: 70px tall; block 22 wide + 4 gap -->
+    <!-- market-pulse: 6 bhav, 3 live -->
+    <g transform="translate(0,135)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#0f766e">market-pulse</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="486" y="12" width="22" height="26" rx="4"/><rect x="512" y="12" width="22" height="26" rx="4"/><rect x="538" y="12" width="22" height="26" rx="4"/></g>
+      <text x="580" y="31" font-size="14" fill="#8b949e">6 + 3</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">live indices + movers, during market hours</text>
+    </g>
+    <!-- stock-researcher: 10 bhav, 1 live -->
+    <g transform="translate(0,205)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#0369a1">stock-researcher</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/><rect x="476" y="12" width="22" height="26" rx="4"/><rect x="502" y="12" width="22" height="26" rx="4"/><rect x="528" y="12" width="22" height="26" rx="4"/><rect x="554" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="590" y="12" width="22" height="26" rx="4"/></g>
+      <text x="632" y="31" font-size="14" fill="#8b949e">10 + 1</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">latest quote, during market hours</text>
+    </g>
+    <!-- eod-screener: 2 bhav direct + python (history, actions) ; live via python -->
+    <g transform="translate(0,275)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#7c3aed">eod-screener</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="none" stroke-width="2.5" stroke-dasharray="4 3"><rect x="372" y="12" width="22" height="26" rx="4" stroke="#0f766e"/><rect x="398" y="12" width="22" height="26" rx="4" stroke="#0f766e"/><rect x="434" y="12" width="22" height="26" rx="4" stroke="#4338ca"/></g>
+      <text x="476" y="31" font-size="14" fill="#8b949e">2 + Python (dashed)</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">picking the most traded stocks (via Python)</text>
+    </g>
+    <!-- corporate-actions-watch: 3 bhav, 1 live + python exdate -->
+    <g transform="translate(0,345)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#b45309">corporate-actions-watch</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="408" y="12" width="22" height="26" rx="4"/></g>
+      <text x="450" y="31" font-size="14" fill="#8b949e">3 + 1, plus the Python ex-date check</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">NSE's previous close for the ex-date check</text>
+    </g>
+    <!-- sector-rotation: 6 bhav, 1 live -->
+    <g transform="translate(0,415)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#be123c">sector-rotation</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="486" y="12" width="22" height="26" rx="4"/></g>
+      <text x="528" y="31" font-size="14" fill="#8b949e">6 + 1</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">finding exact sectoral index names</text>
+    </g>
+    <!-- live-watch: 1 bhav, 10 live -->
+    <g transform="translate(0,485)">
+      <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#4338ca">live-watch</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="356" y="12" width="22" height="26" rx="4"/><rect x="382" y="12" width="22" height="26" rx="4"/><rect x="408" y="12" width="22" height="26" rx="4"/><rect x="434" y="12" width="22" height="26" rx="4"/><rect x="460" y="12" width="22" height="26" rx="4"/><rect x="486" y="12" width="22" height="26" rx="4"/><rect x="512" y="12" width="22" height="26" rx="4"/><rect x="538" y="12" width="22" height="26" rx="4"/><rect x="564" y="12" width="22" height="26" rx="4"/><rect x="590" y="12" width="22" height="26" rx="4"/></g>
+      <text x="632" y="31" font-size="14" fill="#8b949e">1 + 10</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">everything (bhavcopy only for symbol search)</text>
+    </g>
+  </g>
+</svg>

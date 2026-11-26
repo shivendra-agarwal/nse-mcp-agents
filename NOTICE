@@ -1,0 +1,15 @@
+nse-mcp-agents
+Copyright (c) 2026 nse-mcp-agents contributors. Licensed under the MIT License (see LICENSE).
+
+The end-of-day setup definitions in nse_mcp/screener.py (20-day closing-high breakout,
+bull flag, 20-day average reclaim, RSI oversold and oversold bounce, with their thresholds)
+follow those of day-trader-skill:
+
+  day-trader-skill — https://github.com/Jakeschincariol/day-trader-skill
+  Copyright (c) 2026 Jake Schincariol
+  Licensed under the MIT License.
+
+Market data is provided by NSE through its public MCP servers and is subject to NSE's own
+terms (https://www.nseindia.com/nse-mcp). No NSE data is distributed with this repository.
+"NSE" and "Nifty" are trademarks of their respective owners; they are used here only to
+describe the data source. This project is not affiliated with or endorsed by NSE.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">The end-of-day screen, step by step</title>
+  <desc id="d">Universe from the live server, parallel history fetch from Bhavcopy, split and bonus adjustment, liquidity filter, setup rules, ranked hits.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="600" y="34" text-anchor="middle" font-size="22" font-weight="800" fill="#8b949e">python3 -m nse_mcp screen — what happens</text>
+    <g font-size="17" font-weight="800" fill="#fff">
+      <rect x="20" y="70" width="170" height="150" rx="14" fill="#4338ca"/>
+      <rect x="216" y="70" width="170" height="150" rx="14" fill="#0f766e"/>
+      <rect x="412" y="70" width="170" height="150" rx="14" fill="#b45309"/>
+      <rect x="608" y="70" width="170" height="150" rx="14" fill="#475569"/>
+      <rect x="804" y="70" width="170" height="150" rx="14" fill="#7c3aed"/>
+      <rect x="1000" y="70" width="180" height="150" rx="14" fill="#be123c"/>
+      <text x="105" y="104" text-anchor="middle">1 · Universe</text>
+      <text x="301" y="104" text-anchor="middle">2 · History</text>
+      <text x="497" y="104" text-anchor="middle">3 · Adjust</text>
+      <text x="693" y="104" text-anchor="middle">4 · Liquidity</text>
+      <text x="889" y="104" text-anchor="middle">5 · Setups</text>
+      <text x="1090" y="104" text-anchor="middle">6 · Hits</text>
+    </g>
+    <g font-size="14" fill="#f1f5f9" text-anchor="middle">
+      <text x="105" y="136">Top N most traded</text><text x="105" y="156">EQ stocks (live)</text><text x="105" y="176">ETFs dropped</text>
+      <text x="301" y="136">~3 months daily</text><text x="301" y="156">OHLCV, 6 threads</text><text x="301" y="176">retries on 502</text>
+      <text x="497" y="136">&gt;15% overnight gap?</text><text x="497" y="156">look up the split or</text><text x="497" y="176">bonus, apply factor</text>
+      <text x="693" y="136">last session's</text><text x="693" y="156">close ≥ ₹50 and</text><text x="693" y="176">volume ≥ 3 lakh</text>
+      <text x="889" y="136">20-day breakout</text><text x="889" y="156">bull flag · MA reclaim</text><text x="889" y="176">oversold · bounce</text>
+      <text x="1090" y="136">sorted by ₹ traded</text><text x="1090" y="156">with data notes</text><text x="1090" y="176">table or --json</text>
+    </g>
+    <g stroke="#8b949e" stroke-width="2.5" marker-end="url(#a)">
+      <line x1="192" y1="145" x2="212" y2="145"/><line x1="388" y1="145" x2="408" y2="145"/>
+      <line x1="584" y1="145" x2="604" y2="145"/><line x1="780" y1="145" x2="800" y2="145"/>
+      <line x1="976" y1="145" x2="996" y2="145"/>
+    </g>
+    <text x="600" y="262" text-anchor="middle" font-size="15" fill="#8b949e">About 10–25 seconds for 200 stocks. A screen lists charts that match a rule, not stocks to buy.</text>
+  </g>
+</svg>

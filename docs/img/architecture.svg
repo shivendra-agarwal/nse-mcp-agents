@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+  <title id="t">How nse-mcp-agents works</title>
+  <desc id="d">You ask Claude Code; a slash command or your question routes to one of six agents; agents call NSE's two MCP servers directly, and two agents also run the bundled Python toolkit, which calls the same servers.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- column labels -->
+    <g font-size="14" font-weight="700" fill="#8b949e" letter-spacing="1">
+      <text x="95" y="36" text-anchor="middle">YOU</text>
+      <text x="330" y="36" text-anchor="middle">CLAUDE CODE</text>
+      <text x="640" y="36" text-anchor="middle">AGENTS (.claude/agents)</text>
+      <text x="1010" y="36" text-anchor="middle">NSE MCP SERVERS</text>
+    </g>
+
+    <!-- you -->
+    <rect x="20" y="230" width="150" height="110" rx="14" fill="#475569"/>
+    <text x="95" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Your question</text>
+    <text x="95" y="302" text-anchor="middle" font-size="14" fill="#e2e8f0">"How did the</text>
+    <text x="95" y="320" text-anchor="middle" font-size="14" fill="#e2e8f0">market close?"</text>
+
+    <!-- claude code -->
+    <rect x="220" y="70" width="220" height="440" rx="14" fill="#1f2937"/>
+    <text x="330" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">Slash commands</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#fbbf24">
+      <text x="330" y="150" text-anchor="middle">/pulse</text>
+      <text x="330" y="182" text-anchor="middle">/research</text>
+      <text x="330" y="214" text-anchor="middle">/screen</text>
+      <text x="330" y="246" text-anchor="middle">/exdate</text>
+      <text x="330" y="278" text-anchor="middle">/sectors</text>
+      <text x="330" y="310" text-anchor="middle">/quote</text>
+    </g>
+    <line x1="245" y1="340" x2="415" y2="340" stroke="#4b5563"/>
+    <text x="330" y="372" text-anchor="middle" font-size="15" fill="#d1d5db">or plain English:</text>
+    <text x="330" y="396" text-anchor="middle" font-size="15" fill="#d1d5db">Claude picks the agent</text>
+    <text x="330" y="420" text-anchor="middle" font-size="15" fill="#d1d5db">from its description,</text>
+    <text x="330" y="444" text-anchor="middle" font-size="15" fill="#d1d5db">or you name it:</text>
+    <text x="330" y="474" text-anchor="middle" font-size="14" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace">@agent-market-pulse</text>
+
+    <line x1="170" y1="285" x2="214" y2="285" stroke="#8b949e" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- agents -->
+    <g font-size="17" font-weight="700" fill="#fff">
+      <rect x="500" y="70" width="280" height="56" rx="12" fill="#0f766e"/><text x="640" y="104" text-anchor="middle">market-pulse</text>
+      <rect x="500" y="144" width="280" height="56" rx="12" fill="#0369a1"/><text x="640" y="178" text-anchor="middle">stock-researcher</text>
+      <rect x="500" y="218" width="280" height="56" rx="12" fill="#7c3aed"/><text x="640" y="252" text-anchor="middle">eod-screener</text>
+      <rect x="500" y="292" width="280" height="56" rx="12" fill="#b45309"/><text x="640" y="326" text-anchor="middle">corporate-actions-watch</text>
+      <rect x="500" y="366" width="280" height="56" rx="12" fill="#be123c"/><text x="640" y="400" text-anchor="middle">sector-rotation</text>
+      <rect x="500" y="440" width="280" height="56" rx="12" fill="#4338ca"/><text x="640" y="474" text-anchor="middle">live-watch</text>
+    </g>
+    <line x1="440" y1="285" x2="494" y2="285" stroke="#8b949e" stroke-width="2.5" marker-end="url(#a)"/>
+
+    <!-- servers -->
+    <rect x="880" y="90" width="260" height="170" rx="14" fill="#0f766e"/>
+    <text x="1010" y="128" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">nse-bhavcopy</text>
+    <text x="1010" y="156" text-anchor="middle" font-size="15" fill="#ccfbf1">end-of-day data · 21 tools</text>
+    <text x="1010" y="182" text-anchor="middle" font-size="14" fill="#ccfbf1">history · breadth · movers</text>
+    <text x="1010" y="204" text-anchor="middle" font-size="14" fill="#ccfbf1">indices · valuations · actions</text>
+    <text x="1010" y="236" text-anchor="middle" font-size="12" fill="#99f6e4" font-family="ui-monospace, Menlo, Consolas, monospace">mcp.nseindia.in/bhavcopy/cm/mcp</text>
+
+    <rect x="880" y="300" width="260" height="170" rx="14" fill="#4338ca"/>
+    <text x="1010" y="338" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">nse-live</text>
+    <text x="1010" y="366" text-anchor="middle" font-size="15" fill="#e0e7ff">delayed snapshots · 15 tools</text>
+    <text x="1010" y="392" text-anchor="middle" font-size="14" fill="#e0e7ff">quotes · live indices</text>
+    <text x="1010" y="414" text-anchor="middle" font-size="14" fill="#e0e7ff">gainers / losers · freshness</text>
+    <text x="1010" y="446" text-anchor="middle" font-size="12" fill="#c7d2fe" font-family="ui-monospace, Menlo, Consolas, monospace">mcp.nseindia.in/cmmkt/mcp</text>
+
+    <!-- agent -> server arrows -->
+    <g stroke="#8b949e" stroke-width="2.5" fill="none" marker-end="url(#a)">
+      <path d="M786 270 C 830 270, 830 175, 874 175"/>
+      <path d="M786 300 C 830 300, 830 385, 874 385"/>
+    </g>
+    <text x="830" y="290" text-anchor="middle" font-size="13" fill="#8b949e">MCP calls</text>
+    <!-- python lane -->
+    <rect x="500" y="540" width="640" height="76" rx="14" fill="none" stroke="#8b949e" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="520" y="572" font-size="17" font-weight="700" fill="#8b949e">Python toolkit (nse_mcp/), also usable on its own</text>
+    <text x="520" y="598" font-size="15" fill="#8b949e" font-family="ui-monospace, Menlo, Consolas, monospace">python3 -m nse_mcp screen | history | exdate | universe | call</text>
+    <g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="5 4">
+      <path d="M500 246 C 462 246, 462 566, 494 568"/>
+      <path d="M500 320 C 474 320, 474 592, 494 594"/>
+      <path d="M1140 560 C 1185 540, 1185 480, 1146 462"/>
+    </g>
+    <text x="436" y="540" text-anchor="end" font-size="13" fill="#8b949e">screener and ex-date</text>
+    <text x="436" y="558" text-anchor="end" font-size="13" fill="#8b949e">checks run via Bash</text>
+  </g>
+</svg>

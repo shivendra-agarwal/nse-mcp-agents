@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.preview.html
+# never commit downloaded data
+data/
+*.json.gz
+*.csv
+.claude/settings.local.json

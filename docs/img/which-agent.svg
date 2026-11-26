@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Which agent do I use?</title>
+  <desc id="d">Six cards. Each shows the kind of question, the agent that answers it, its slash command and which NSE server it uses.</desc>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#8b949e">Which agent do I use?  <tspan font-size="16" font-weight="600">(chips: NSE servers used)</tspan></text>
+
+    <!-- card template: 360 x 250 -->
+    <g transform="translate(30,70)">
+      <rect width="360" height="245" rx="16" fill="#0f766e"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">market-pulse</text>
+      <text x="22" y="66" font-size="15" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace">/pulse [date]</text>
+      <g font-size="15" fill="#ccfbf1">
+        <text x="22" y="104">“How did the market close?”</text>
+        <text x="22" y="128">“What moved today?”</text>
+        <text x="22" y="152">Breadth · VIX · movers · rotation</text>
+      </g>
+      <rect x="22" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="69" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+      <rect x="124" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="154" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+    </g>
+
+    <g transform="translate(420,70)">
+      <rect width="360" height="245" rx="16" fill="#0369a1"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">stock-researcher</text>
+      <text x="22" y="66" font-size="15" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace">/research TITAN</text>
+      <g font-size="15" fill="#e0f2fe">
+        <text x="22" y="104">“Tell me about TITAN”</text>
+        <text x="22" y="128">“Compare HDFCBANK and ICICIBANK”</text>
+        <text x="22" y="152">52w range · averages · vs Nifty</text>
+      </g>
+      <rect x="22" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="69" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+      <rect x="124" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="154" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+    </g>
+
+    <g transform="translate(810,70)">
+      <rect width="360" height="245" rx="16" fill="#7c3aed"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">eod-screener</text>
+      <text x="22" y="66" font-size="15" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace">/screen --top 300</text>
+      <g font-size="15" fill="#ede9fe">
+        <text x="22" y="104">“Which stocks broke out?”</text>
+        <text x="22" y="128">“Find oversold large caps”</text>
+        <text x="22" y="152">Breakouts · flags · MA reclaims</text>
+      </g>
+      <rect x="22" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="69" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+      <rect x="124" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="154" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+      <rect x="192" y="196" width="76" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="230" y="215" text-anchor="middle" font-size="13" fill="#fff">Python</text>
+    </g>
+
+    <g transform="translate(30,335)">
+      <rect width="360" height="245" rx="16" fill="#b45309"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">corporate-actions-watch</text>
+      <text x="22" y="66" font-size="15" fill="#fde68a" font-family="ui-monospace, Menlo, Consolas, monospace">/exdate ITC</text>
+      <g font-size="15" fill="#ffedd5">
+        <text x="22" y="104">“Did RELIANCE issue a bonus?”</text>
+        <text x="22" y="128">“Is ITC ex-dividend today?”</text>
+        <text x="22" y="152">Dividends · splits · bonus · rights</text>
+      </g>
+      <rect x="22" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.2"/><text x="69" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+      <rect x="124" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.2"/><text x="154" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+      <rect x="192" y="196" width="76" height="28" rx="14" fill="#ffffff" fill-opacity="0.2"/><text x="230" y="215" text-anchor="middle" font-size="13" fill="#fff">Python</text>
+    </g>
+
+    <g transform="translate(420,335)">
+      <rect width="360" height="245" rx="16" fill="#be123c"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">sector-rotation</text>
+      <text x="22" y="66" font-size="15" fill="#fde68a" font-family="ui-monospace, Menlo, Consolas, monospace">/sectors 3M</text>
+      <g font-size="15" fill="#ffe4e6">
+        <text x="22" y="104">“Which sectors lead this month?”</text>
+        <text x="22" y="128">“Is Nifty IT expensive?”</text>
+        <text x="22" y="152">Index returns · P/E · P/B · yield</text>
+      </g>
+      <rect x="22" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.2"/><text x="69" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+      <rect x="124" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.2"/><text x="154" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+    </g>
+
+    <g transform="translate(810,335)">
+      <rect width="360" height="245" rx="16" fill="#4338ca"/>
+      <text x="22" y="40" font-size="22" font-weight="800" fill="#fff">live-watch</text>
+      <text x="22" y="66" font-size="15" fill="#fbbf24" font-family="ui-monospace, Menlo, Consolas, monospace">/quote SBIN NIFTY 50</text>
+      <g font-size="15" fill="#e0e7ff">
+        <text x="22" y="104">“What is SBIN trading at?”</text>
+        <text x="22" y="128">“Live top gainers”</text>
+        <text x="22" y="152">Delayed ~1–3 min, with timestamp</text>
+      </g>
+      <rect x="22" y="196" width="60" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="52" y="215" text-anchor="middle" font-size="13" fill="#fff">live</text>
+      <rect x="90" y="196" width="94" height="28" rx="14" fill="#ffffff" fill-opacity="0.18"/><text x="137" y="215" text-anchor="middle" font-size="13" fill="#fff">bhavcopy</text>
+    </g>
+  </g>
+</svg>
