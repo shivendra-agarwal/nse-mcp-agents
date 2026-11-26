@@ -7,13 +7,14 @@ on:
 jobs:
   offline:
     runs-on: ubuntu-latest
+    # The official Python images keep every version available (3.9 is gone from the runner's
+    # own toolcache), and 3.9 matters: it is the python3 that ships with macOS.
+    container: python:${{ matrix.python }}-slim
     strategy:
+      fail-fast: false
       matrix:
         python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
       - name: Unit tests (no network)
         run: python -m unittest discover -s tests -v
