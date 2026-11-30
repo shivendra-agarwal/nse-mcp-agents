@@ -44,8 +44,12 @@ Every agent follows these rules:
 1. Pick the session: during market hours it adds a delayed live view.
 2. Call `get_market_mood`, `get_market_breadth`, `get_top_movers` (gain and loss),
    `get_top_by_volume` (by ₹ value) and `get_index_movers`.
-3. When the market is open, add live `cm_get_data_status`, `cm_get_live_indices` and
-   `nse_get_market_movers`.
+3. When the market is open, add live `cm_get_data_status`, `cm_get_live_indices`,
+   `nse_get_market_movers` and `cm_get_market_wrap` (plus `cm_get_open_bell` in the first hour).
+4. After 15:30 IST, before NSE publishes the day's Bhavcopy, use `cm_get_market_wrap` (when
+   `final` is true) and `cm_get_closing_bell` for today's close.
+5. For any top mover beyond ±20%, check `get_corporate_actions` for a split or bonus that day,
+   since Bhavcopy prices are unadjusted.
 
 **Output:**
 ```
@@ -74,14 +78,15 @@ Breadth · India VIX · key indices · top gainers/losers · most traded · stro
 **Steps:**
 1. Resolve the symbol with `search_symbols`.
 2. For each stock, call `get_52_week_high_low`, `moving_average` (20/50/200),
-   `get_volume_analysis`, `get_stock_vs_index` (against Nifty 50), `get_corporate_actions` (12
-   months), and the live `cm_get_stock_quote` when the market is open.
+   `get_volume_analysis`, `get_stock_vs_index` (against Nifty 50), `get_price_performance`
+   (1W–1Y, flagged when a split or bonus falls inside a period), `get_volatility`,
+   `get_corporate_actions` (12 months), and the live `cm_get_stock_quote` when the market is open.
 3. Several stocks: `compare_stocks`.
 4. If a split or bonus falls inside the period, use the adjusted history from
    `python3 -m nse_mcp history`, or warn that the raw prices are distorted.
 
 **Output:** a metric table (last price, 52-week range, distance from the averages, return against
-Nifty, volume trend), corporate actions and data notes.
+Nifty, 1W–1Y returns, volatility, volume trend), corporate actions and data notes.
 
 **Call it:**
 - `/research TITAN`

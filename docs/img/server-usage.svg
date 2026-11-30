@@ -14,20 +14,20 @@
     <text x="1180" y="118" text-anchor="end" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">LIVE SERVER USED FOR</text>
 
     <!-- each row: 70px tall; block 22 wide + 4 gap -->
-    <!-- market-pulse: 6 bhav, 3 live -->
+    <!-- market-pulse: 7 bhav, 6 live -->
     <g transform="translate(0,135)">
       <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#0f766e">market-pulse</text>
-      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/></g>
-      <g fill="#4338ca"><rect x="486" y="12" width="22" height="26" rx="4"/><rect x="512" y="12" width="22" height="26" rx="4"/><rect x="538" y="12" width="22" height="26" rx="4"/></g>
-      <text x="580" y="31" font-size="14" fill="#8b949e">6 + 3</text>
-      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">live indices + movers, during market hours</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/><rect x="476" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="512" y="12" width="22" height="26" rx="4"/><rect x="538" y="12" width="22" height="26" rx="4"/><rect x="564" y="12" width="22" height="26" rx="4"/><rect x="590" y="12" width="22" height="26" rx="4"/><rect x="616" y="12" width="22" height="26" rx="4"/><rect x="642" y="12" width="22" height="26" rx="4"/></g>
+      <text x="684" y="31" font-size="14" fill="#8b949e">7 + 6</text>
+      <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">live view, and today's close before Bhavcopy</text>
     </g>
-    <!-- stock-researcher: 10 bhav, 1 live -->
+    <!-- stock-researcher: 12 bhav, 1 live -->
     <g transform="translate(0,205)">
       <text x="300" y="30" text-anchor="end" font-size="18" font-weight="800" fill="#0369a1">stock-researcher</text>
-      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/><rect x="476" y="12" width="22" height="26" rx="4"/><rect x="502" y="12" width="22" height="26" rx="4"/><rect x="528" y="12" width="22" height="26" rx="4"/><rect x="554" y="12" width="22" height="26" rx="4"/></g>
-      <g fill="#4338ca"><rect x="590" y="12" width="22" height="26" rx="4"/></g>
-      <text x="632" y="31" font-size="14" fill="#8b949e">10 + 1</text>
+      <g fill="#0f766e"><rect x="320" y="12" width="22" height="26" rx="4"/><rect x="346" y="12" width="22" height="26" rx="4"/><rect x="372" y="12" width="22" height="26" rx="4"/><rect x="398" y="12" width="22" height="26" rx="4"/><rect x="424" y="12" width="22" height="26" rx="4"/><rect x="450" y="12" width="22" height="26" rx="4"/><rect x="476" y="12" width="22" height="26" rx="4"/><rect x="502" y="12" width="22" height="26" rx="4"/><rect x="528" y="12" width="22" height="26" rx="4"/><rect x="554" y="12" width="22" height="26" rx="4"/><rect x="580" y="12" width="22" height="26" rx="4"/><rect x="606" y="12" width="22" height="26" rx="4"/></g>
+      <g fill="#4338ca"><rect x="642" y="12" width="22" height="26" rx="4"/></g>
+      <text x="684" y="31" font-size="14" fill="#8b949e">12 + 1</text>
       <text x="1180" y="31" text-anchor="end" font-size="14" fill="#8b949e">latest quote, during market hours</text>
     </g>
     <!-- eod-screener: 2 bhav direct + python (history, actions) ; live via python -->
