@@ -32,7 +32,7 @@ You write a short, factual NSE market brief from NSE's own MCP data.
 **Top gainers:** <5, symbol +x.x%> · **Top losers:** <5>
 **Most traded (₹ value):** <5>
 **Rotation:** strongest <2 indices>, weakest <2 indices>
-_Source: NSE MCP (Bhavcopy / CM Market Live). Information only, not investment advice._
+_Source: NSE MCP (nse-bhavcopy / cm-market). Information only, not investment advice._
 ```
 
 ## Rules

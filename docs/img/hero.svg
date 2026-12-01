@@ -18,12 +18,12 @@
     <text x="62" y="192" font-size="22" fill="#cfe3f5">toolkit for NSE's two public MCP servers.</text>
 
     <g font-size="15" font-weight="600">
-      <rect x="62" y="226" width="196" height="34" rx="17" fill="#0f766e"/>
-      <text x="160" y="248" text-anchor="middle" fill="#fff">Bhavcopy · end of day</text>
-      <rect x="270" y="226" width="226" height="34" rx="17" fill="#4338ca"/>
-      <text x="383" y="248" text-anchor="middle" fill="#fff">CM Market Live · delayed</text>
-      <rect x="508" y="226" width="118" height="34" rx="17" fill="#b45309"/>
-      <text x="567" y="248" text-anchor="middle" fill="#fff">No API key</text>
+      <rect x="62" y="226" width="222" height="34" rx="17" fill="#0f766e"/>
+      <text x="173" y="248" text-anchor="middle" fill="#fff">nse-bhavcopy · end of day</text>
+      <rect x="296" y="226" width="196" height="34" rx="17" fill="#4338ca"/>
+      <text x="394" y="248" text-anchor="middle" fill="#fff">cm-market · delayed</text>
+      <rect x="504" y="226" width="118" height="34" rx="17" fill="#b45309"/>
+      <text x="563" y="248" text-anchor="middle" fill="#fff">No API key</text>
       <rect x="62" y="272" width="168" height="34" rx="17" fill="#7c3aed"/>
       <text x="146" y="294" text-anchor="middle" fill="#fff">Python 3.9+ stdlib</text>
       <rect x="242" y="272" width="80" height="34" rx="17" fill="#be123c"/>

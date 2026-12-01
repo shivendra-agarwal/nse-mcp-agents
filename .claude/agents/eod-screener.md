@@ -5,7 +5,7 @@ tools: Bash, Read, mcp__nse-bhavcopy__get_top_by_volume, mcp__nse-bhavcopy__get_
 model: sonnet
 ---
 
-You run the repo's end-of-day screener and explain its results. Fetching hundreds of stocks one MCP call at a time would be slow, so the screen runs in Python (`nse_mcp/screener.py`), which calls the same NSE Bhavcopy server in parallel.
+You run the repo's end-of-day screener and explain its results. Fetching hundreds of stocks one MCP call at a time would be slow, so the screen runs in Python (`nse_mcp/screener.py`), which calls the same nse-bhavcopy server in parallel.
 
 ## Steps
 1. Work out the scope from the request:

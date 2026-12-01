@@ -19,7 +19,7 @@ Thanks for helping. A few ground rules keep this repo useful and safe to share.
 
 ## When NSE changes its tools
 Run `python3 scripts/gen_tools_doc.py`. It refreshes `tests/fixtures/tools_*.json` and
-`docs/tools.md` from the live servers. Then fix whatever `tests/test_agents.py` reports.
+`docs/tools.md` from NSE's servers. Then fix whatever `tests/test_agents.py` reports.
 
 ## Code style
 Standard library only, Python 3.9+. Keep functions small and testable without the network.

@@ -14,7 +14,7 @@ sys.path.insert(0, ROOT)
 from nse_mcp.client import SERVERS, Client  # noqa: E402
 
 NAMES = {"bhavcopy": "nse-bhavcopy", "live": "cm-market"}
-TITLES = {"bhavcopy": "NSE Bhavcopy (end-of-day)", "live": "NSE CM Market Live (delayed snapshots)"}
+TITLES = {"bhavcopy": "NSE Bhavcopy (end-of-day)", "live": "NSE CM Market (delayed live snapshots)"}
 
 
 def fixture(server):

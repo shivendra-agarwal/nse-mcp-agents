@@ -185,7 +185,7 @@ exists on NSE's servers.
 | `python3 -m nse_mcp tools [bhavcopy\|live] [--json]` | Lists a server's tools and their arguments |
 | `python3 -m nse_mcp call SERVER TOOL '{json}'` | Calls any tool and prints the JSON |
 | `python3 -m nse_mcp history SYMBOL [--months 3] [--raw] [--csv]` | Daily OHLCV, adjusted for splits and bonuses unless you pass `--raw` |
-| `python3 -m nse_mcp universe [--top 200] [--include-etfs]` | The most traded EQ stocks, from the live server |
+| `python3 -m nse_mcp universe [--top 200] [--include-etfs]` | The most traded EQ stocks, from `cm-market` |
 | `python3 -m nse_mcp screen [--top N \| --symbols A,B \| --file F] [--setup …] [--json]` | End-of-day setup screen |
 | `python3 -m nse_mcp exdate SYMBOL [--json]` | Checks whether the stock goes ex today |
 
@@ -210,7 +210,7 @@ print(h["rows"][-1], h["notes"])
 
 ## Things to know about the data
 
-These are what we found while building and testing against the live servers, as of November 2026.
+These are what we found while building and testing against NSE's servers, as of November 2026.
 
 | Topic | What to expect | What this repo does |
 | --- | --- | --- |
@@ -232,8 +232,8 @@ The servers are plain Streamable HTTP MCP endpoints, so any MCP client can use t
 
 | Server | URL |
 | --- | --- |
-| Bhavcopy (end of day, 25 tools) | `https://mcp.nseindia.in/bhavcopy/cm/mcp` |
-| CM Market Live (delayed, 18 tools) | `https://mcp.nseindia.in/cmmkt/mcp` |
+| `nse-bhavcopy` (end of day, 25 tools) | `https://mcp.nseindia.in/bhavcopy/cm/mcp` |
+| `cm-market` (delayed live, 18 tools) | `https://mcp.nseindia.in/cmmkt/mcp` |
 
 Claude Code, global rather than per project:
 
@@ -261,7 +261,7 @@ nse_mcp/                   Python toolkit, standard library only
   exdate.py                ex-date check
   universe.py              most-traded EQ stocks, ETF filter
   cli.py                   python3 -m nse_mcp …
-scripts/gen_tools_doc.py   refresh docs/tools.md + test fixtures from the live servers
+scripts/gen_tools_doc.py   refresh docs/tools.md + test fixtures from NSE's servers
 docs/                      agents.md, tools.md, images
 examples/                  example prompts + a library quickstart
 tests/                     offline unit tests on synthetic data
