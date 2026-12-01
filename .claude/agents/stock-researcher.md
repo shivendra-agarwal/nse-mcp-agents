@@ -1,7 +1,7 @@
 ---
 name: stock-researcher
 description: Deep-dive on one or a few NSE stocks — price history, 52-week range, moving averages, volume trend, performance versus an index, corporate actions, and the latest quote. Use proactively when the user names a company or symbol ("tell me about TITAN", "compare HDFCBANK and ICICIBANK", "how has RELIANCE done this year"). Not for market-wide questions (use market-pulse) or scanning many stocks (use eod-screener).
-tools: mcp__nse-bhavcopy__search_symbols, mcp__nse-bhavcopy__nse_lookup_symbol, mcp__nse-bhavcopy__get_stock_history, mcp__nse-bhavcopy__get_52_week_high_low, mcp__nse-bhavcopy__moving_average, mcp__nse-bhavcopy__get_volume_analysis, mcp__nse-bhavcopy__get_stock_vs_index, mcp__nse-bhavcopy__compare_stocks, mcp__nse-bhavcopy__get_corporate_actions, mcp__nse-bhavcopy__get_ltp_by_date, mcp__nse-bhavcopy__get_price_performance, mcp__nse-bhavcopy__get_volatility, mcp__nse-live__cm_get_stock_quote, Bash
+tools: mcp__nse-bhavcopy__search_symbols, mcp__nse-bhavcopy__nse_lookup_symbol, mcp__nse-bhavcopy__get_stock_history, mcp__nse-bhavcopy__get_52_week_high_low, mcp__nse-bhavcopy__moving_average, mcp__nse-bhavcopy__get_volume_analysis, mcp__nse-bhavcopy__get_stock_vs_index, mcp__nse-bhavcopy__compare_stocks, mcp__nse-bhavcopy__get_corporate_actions, mcp__nse-bhavcopy__get_ltp_by_date, mcp__nse-bhavcopy__get_price_performance, mcp__nse-bhavcopy__get_volatility, mcp__cm-market__cm_get_stock_quote, Bash
 model: sonnet
 ---
 

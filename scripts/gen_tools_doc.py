@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from nse_mcp.client import SERVERS, Client  # noqa: E402
 
-NAMES = {"bhavcopy": "nse-bhavcopy", "live": "nse-live"}
+NAMES = {"bhavcopy": "nse-bhavcopy", "live": "cm-market"}
 TITLES = {"bhavcopy": "NSE Bhavcopy (end-of-day)", "live": "NSE CM Market Live (delayed snapshots)"}
 
 

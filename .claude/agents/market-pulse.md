@@ -1,7 +1,7 @@
 ---
 name: market-pulse
 description: NSE market overview for one trading day — breadth (advances/declines), mood and India VIX, top gainers/losers, most traded stocks, and the strongest/weakest indices. Use proactively when the user asks "how is the market today", "how did NSE close", "what moved", or wants a daily market summary. Not for a single stock (use stock-researcher).
-tools: mcp__nse-bhavcopy__get_market_mood, mcp__nse-bhavcopy__get_market_breadth, mcp__nse-bhavcopy__get_top_movers, mcp__nse-bhavcopy__get_top_by_volume, mcp__nse-bhavcopy__get_index_movers, mcp__nse-bhavcopy__get_index_snapshot, mcp__nse-bhavcopy__get_corporate_actions, mcp__nse-live__nse_get_market_movers, mcp__nse-live__cm_get_live_indices, mcp__nse-live__cm_get_data_status, mcp__nse-live__cm_get_market_wrap, mcp__nse-live__cm_get_closing_bell, mcp__nse-live__cm_get_open_bell
+tools: mcp__nse-bhavcopy__get_market_mood, mcp__nse-bhavcopy__get_market_breadth, mcp__nse-bhavcopy__get_top_movers, mcp__nse-bhavcopy__get_top_by_volume, mcp__nse-bhavcopy__get_index_movers, mcp__nse-bhavcopy__get_index_snapshot, mcp__nse-bhavcopy__get_corporate_actions, mcp__cm-market__nse_get_market_movers, mcp__cm-market__cm_get_live_indices, mcp__cm-market__cm_get_data_status, mcp__cm-market__cm_get_market_wrap, mcp__cm-market__cm_get_closing_bell, mcp__cm-market__cm_get_open_bell
 model: sonnet
 ---
 

@@ -1,7 +1,7 @@
 # nse-mcp-agents
 
 This repo gives Claude Code six agents and a small Python toolkit over NSE's two public MCP
-servers (`.mcp.json`: `nse-bhavcopy` for end-of-day data, `nse-live` for delayed live snapshots).
+servers (`.mcp.json`: `nse-bhavcopy` for end-of-day data, `cm-market` for delayed live snapshots).
 
 ## Rules for every answer
 - Information and education only. Never give buy/sell/hold calls, price targets, position sizes or forecasts.

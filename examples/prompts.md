@@ -1,7 +1,7 @@
 # Example prompts
 
 Run these inside Claude Code from the repo root. The first time, approve the `nse-bhavcopy` and
-`nse-live` servers.
+`cm-market` servers.
 
 ## Market
 - `/pulse`

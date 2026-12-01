@@ -12,7 +12,7 @@ change what an agent does, edit its file.
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 | Scope | whole market | 1–10 stocks | 100–500 stocks | 1 stock | indices | stocks / indices |
 | 🟩 `nse-bhavcopy` (EOD) tools | 6 | 10 | 2 + Python | 3 + Python | 6 | 1 (symbol search) |
-| 🟦 `nse-live` (delayed) tools | 3, when open | 1 (quote) | via Python (stock list) | 1 (previous close) | 1 (index names) | 10 |
+| 🟦 `cm-market` (delayed) tools | 3, when open | 1 (quote) | via Python (stock list) | 1 (previous close) | 1 (index names) | 10 |
 | Main source | Bhavcopy | Bhavcopy | Bhavcopy | Bhavcopy | Bhavcopy | Live |
 | Runs Python | — | optional | ✅ | ✅ | — | — |
 | Model | sonnet | sonnet | sonnet | sonnet | sonnet | haiku |

@@ -55,7 +55,7 @@ claude
 ```
 
 1. Claude Code reads [`.mcp.json`](.mcp.json) and asks you to approve two project servers,
-   `nse-bhavcopy` and `nse-live`. Approve both. To check them later, run `claude mcp list`.
+   `nse-bhavcopy` and `cm-market`. Approve both. To check them later, run `claude mcp list`.
 2. Try a command:
 
 ```text
@@ -108,13 +108,13 @@ To get an `nse-mcp` command on your PATH, run `pip install .` (optional).
 **Yes.** All six agents use both servers, but each leans on one:
 
 - **Five agents mainly use 🟩 `nse-bhavcopy`.** End-of-day data is complete and official. Four of
-  them use 🟦 `nse-live` for a delayed live view, a quote or exact index names. The eod-screener
+  them use 🟦 `cm-market` for a delayed live view, a quote or exact index names. The eod-screener
   uses it through Python, to pick the stocks to scan.
-- **`live-watch` mainly uses 🟦 `nse-live`.** It uses Bhavcopy only to look up symbols.
+- **`live-watch` mainly uses 🟦 `cm-market`.** It uses Bhavcopy only to look up symbols.
 
-<p align="center"><img src="docs/img/server-usage.svg" alt="Tools each agent may call on nse-bhavcopy and nse-live; every agent uses both" width="100%"></p>
+<p align="center"><img src="docs/img/server-usage.svg" alt="Tools each agent may call on nse-bhavcopy and cm-market; every agent uses both" width="100%"></p>
 
-| Agent | What it answers | Slash command | 🟩 `nse-bhavcopy` tools (end of day) | 🟦 `nse-live` tools (delayed) | Model |
+| Agent | What it answers | Slash command | 🟩 `nse-bhavcopy` tools (end of day) | 🟦 `cm-market` tools (delayed) | Model |
 | --- | --- | --- | --- | --- | --- |
 | **[market-pulse](.claude/agents/market-pulse.md)** | The whole market on one day: breadth, mood and India VIX, top gainers and losers, most traded stocks, leading and lagging indices | `/pulse [date]` | **7:** `get_market_mood`, `get_market_breadth`, `get_top_movers`, `get_top_by_volume`, `get_index_movers`, `get_index_snapshot`, `get_corporate_actions` (to explain moves beyond ±20%) | **6:** `nse_get_market_movers`, `cm_get_live_indices`, `cm_get_data_status`, `cm_get_market_wrap`, `cm_get_closing_bell`, `cm_get_open_bell`. Used during market hours, and for today's close before Bhavcopy has it | sonnet |
 | **[stock-researcher](.claude/agents/stock-researcher.md)** | One to ten stocks: 52-week range, 20/50/200-day averages, 1W–1Y returns, volatility, volume trend, return against Nifty, corporate actions, side-by-side comparison | `/research SYMBOL …` | **12:** `search_symbols`, `nse_lookup_symbol`, `get_stock_history`, `get_52_week_high_low`, `moving_average`, `get_volume_analysis`, `get_stock_vs_index`, `compare_stocks`, `get_corporate_actions`, `get_ltp_by_date`, `get_price_performance`, `get_volatility` | **1:** `cm_get_stock_quote`, for the latest quote during market hours | sonnet |
@@ -140,7 +140,7 @@ flowchart LR
     b4[index movers · valuation · compare]
     b5[symbol search]
   end
-  subgraph L["🟦 nse-live · delayed"]
+  subgraph L["🟦 cm-market · delayed"]
     l1[stock / index quotes]
     l2[live movers · live indices]
     l3[data freshness]
@@ -239,7 +239,7 @@ Claude Code, global rather than per project:
 
 ```bash
 claude mcp add --transport http nse-bhavcopy https://mcp.nseindia.in/bhavcopy/cm/mcp
-claude mcp add --transport http nse-live https://mcp.nseindia.in/cmmkt/mcp
+claude mcp add --transport http cm-market https://mcp.nseindia.in/cmmkt/mcp
 ```
 
 [docs/tools.md](docs/tools.md) has every tool with its arguments. It is generated from the servers

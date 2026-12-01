@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
   <title id="t">Which NSE MCP server each agent uses</title>
-  <desc id="d">All six agents use both NSE servers. Bars show how many tools each agent may call on nse-bhavcopy (end of day) and nse-live (delayed snapshots); notes say when the live server is used.</desc>
+  <desc id="d">All six agents use both NSE servers. Bars show how many tools each agent may call on nse-bhavcopy (end of day) and cm-market (delayed snapshots); notes say when the live server is used.</desc>
   <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="600" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#8b949e">Every agent uses both NSE MCP servers</text>
     <g font-size="15" font-weight="700">
       <rect x="388" y="62" width="18" height="18" rx="4" fill="#0f766e"/>
       <text x="414" y="77" fill="#8b949e">nse-bhavcopy · end of day</text>
       <rect x="640" y="62" width="18" height="18" rx="4" fill="#4338ca"/>
-      <text x="666" y="77" fill="#8b949e">nse-live · delayed snapshots</text>
+      <text x="666" y="77" fill="#8b949e">cm-market · delayed snapshots</text>
     </g>
     <text x="300" y="118" text-anchor="end" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">AGENT</text>
     <text x="320" y="118" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1">TOOLS IT MAY CALL (one block = one tool)</text>

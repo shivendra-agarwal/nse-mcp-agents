@@ -61,7 +61,7 @@
     <text x="1010" y="236" text-anchor="middle" font-size="12" fill="#99f6e4" font-family="ui-monospace, Menlo, Consolas, monospace">mcp.nseindia.in/bhavcopy/cm/mcp</text>
 
     <rect x="880" y="300" width="260" height="170" rx="14" fill="#4338ca"/>
-    <text x="1010" y="338" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">nse-live</text>
+    <text x="1010" y="338" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">cm-market</text>
     <text x="1010" y="366" text-anchor="middle" font-size="15" fill="#e0e7ff">delayed snapshots · 18 tools</text>
     <text x="1010" y="392" text-anchor="middle" font-size="14" fill="#e0e7ff">quotes · live indices</text>
     <text x="1010" y="414" text-anchor="middle" font-size="14" fill="#e0e7ff">gainers / losers · freshness</text>

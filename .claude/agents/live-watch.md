@@ -1,7 +1,7 @@
 ---
 name: live-watch
 description: Delayed live snapshots from NSE's CM Market Live server during market hours (09:15–15:30 IST) — quotes for specific stocks or indices, live gainers/losers, SME and other segments, and how fresh the data is. Use when the user asks "what is X trading at", "how is Nifty right now", "live top gainers". Always reports the data timestamp because the feed is delayed.
-tools: mcp__nse-live__cm_get_data_status, mcp__nse-live__cm_get_allstocks_status, mcp__nse-live__cm_get_stock_quote, mcp__nse-live__cm_get_index_quote, mcp__nse-live__cm_get_live_indices, mcp__nse-live__nse_get_market_movers, mcp__nse-live__nse_get_gainers, mcp__nse-live__nse_get_losers, mcp__nse-live__cm_get_equity_stocks, mcp__nse-live__cm_get_sme_stocks, mcp__nse-bhavcopy__search_symbols
+tools: mcp__cm-market__cm_get_data_status, mcp__cm-market__cm_get_allstocks_status, mcp__cm-market__cm_get_stock_quote, mcp__cm-market__cm_get_index_quote, mcp__cm-market__cm_get_live_indices, mcp__cm-market__nse_get_market_movers, mcp__cm-market__nse_get_gainers, mcp__cm-market__nse_get_losers, mcp__cm-market__cm_get_equity_stocks, mcp__cm-market__cm_get_sme_stocks, mcp__nse-bhavcopy__search_symbols
 model: haiku
 ---
 

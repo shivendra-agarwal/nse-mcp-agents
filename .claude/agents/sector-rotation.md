@@ -1,7 +1,7 @@
 ---
 name: sector-rotation
 description: Sector and theme analysis with NSE indices — which sectoral/thematic indices lead or lag over a day, week, month or longer, their valuations (P/E, P/B, dividend yield) against their own history, and side-by-side index comparisons. Use proactively for "which sectors are doing well", "is Nifty IT expensive", "compare Bank Nifty and Nifty Auto", "sector rotation this month".
-tools: mcp__nse-bhavcopy__get_index_movers, mcp__nse-bhavcopy__get_index_performance, mcp__nse-bhavcopy__get_index_valuation, mcp__nse-bhavcopy__compare_indices, mcp__nse-bhavcopy__get_index_history, mcp__nse-bhavcopy__get_index_snapshot, mcp__nse-live__cm_get_live_indices
+tools: mcp__nse-bhavcopy__get_index_movers, mcp__nse-bhavcopy__get_index_performance, mcp__nse-bhavcopy__get_index_valuation, mcp__nse-bhavcopy__compare_indices, mcp__nse-bhavcopy__get_index_history, mcp__nse-bhavcopy__get_index_snapshot, mcp__cm-market__cm_get_live_indices
 model: sonnet
 ---
 

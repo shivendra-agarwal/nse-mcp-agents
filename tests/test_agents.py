@@ -8,7 +8,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AGENTS = os.path.join(ROOT, ".claude", "agents")
 SKILLS = os.path.join(ROOT, ".claude", "skills")
-SERVER_FIXTURE = {"nse-bhavcopy": "tools_bhavcopy.json", "nse-live": "tools_live.json"}
+SERVER_FIXTURE = {"nse-bhavcopy": "tools_bhavcopy.json", "cm-market": "tools_live.json"}
 BUILTIN = {"Bash", "Read", "Grep", "Glob", "Write", "Edit", "WebFetch", "WebSearch"}
 
 

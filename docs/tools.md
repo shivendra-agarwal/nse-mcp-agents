@@ -34,7 +34,7 @@ Endpoint: `https://mcp.nseindia.in/bhavcopy/cm/mcp`
 | `nse_lookup_symbol` | `query`* | Look up NSE ticker symbols by partial name or keyword. Returns matching ticker list only — no price data. Use this to find the exact NSE symbol before calling other tools. Faster and lighter than search_symbols when you only need the ticker. |
 | `search_symbols` | `query`* | Search for NSE stock symbols by company name or partial symbol. Returns matching symbols with latest close price and % change. Use this when you do not know the exact NSE symbol for a company. |
 
-## NSE CM Market Live (delayed snapshots) — `nse-live`
+## NSE CM Market Live (delayed snapshots) — `cm-market`
 
 Endpoint: `https://mcp.nseindia.in/cmmkt/mcp`
 

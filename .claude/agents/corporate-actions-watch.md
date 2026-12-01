@@ -1,7 +1,7 @@
 ---
 name: corporate-actions-watch
 description: Corporate actions for NSE stocks — dividends, splits, bonuses, rights, buybacks — and whether a stock goes ex today. Use proactively when the user asks "did X split", "dividend history of Y", "is Z ex-dividend today", or before comparing prices across a long period. Explains how splits and bonuses distort unadjusted Bhavcopy prices.
-tools: mcp__nse-bhavcopy__get_corporate_actions, mcp__nse-bhavcopy__get_stock_history, mcp__nse-bhavcopy__search_symbols, mcp__nse-live__cm_get_stock_quote, Bash
+tools: mcp__nse-bhavcopy__get_corporate_actions, mcp__nse-bhavcopy__get_stock_history, mcp__nse-bhavcopy__search_symbols, mcp__cm-market__cm_get_stock_quote, Bash
 model: sonnet
 ---
 

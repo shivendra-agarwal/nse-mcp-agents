@@ -9,7 +9,7 @@ Thanks for helping. A few ground rules keep this repo useful and safe to share.
 
 ## Adding or changing an agent
 1. Create `.claude/agents/<name>.md` with `name`, `description` (say *when* to use it), an explicit
-   `tools:` list (`mcp__nse-bhavcopy__<tool>` / `mcp__nse-live__<tool>`), and `model`.
+   `tools:` list (`mcp__nse-bhavcopy__<tool>` / `mcp__cm-market__<tool>`), and `model`.
 2. In the body include `## Steps`, `## Output` (a fixed format) and `## Rules` (no advice, dates on
    every number).
 3. Optionally add a slash command in `.claude/skills/<command>/SKILL.md` that names the agent in bold
