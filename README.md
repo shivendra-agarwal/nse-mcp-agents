@@ -232,8 +232,8 @@ The servers are plain Streamable HTTP MCP endpoints, so any MCP client can use t
 
 | Server | URL |
 | --- | --- |
-| Bhavcopy (end of day, 21 tools) | `https://mcp.nseindia.in/bhavcopy/cm/mcp` |
-| CM Market Live (delayed, 15 tools) | `https://mcp.nseindia.in/cmmkt/mcp` |
+| Bhavcopy (end of day, 25 tools) | `https://mcp.nseindia.in/bhavcopy/cm/mcp` |
+| CM Market Live (delayed, 18 tools) | `https://mcp.nseindia.in/cmmkt/mcp` |
 
 Claude Code, global rather than per project:
 
